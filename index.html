@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apollo Autoworks Semarang | Premium Detailing, Coating & PPF</title>
+    <meta name="description" content="Apollo Autoworks Semarang provides world-class premium car detailing, ceramic coating, paint protection film (PPF), premium car wash, oil service, and autolighting upgrades. Established in 2024.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+
+    <!-- Floating Book Now Button (Shown after scrolling) -->
+    <a href="#booking" class="floating-book-now" id="floating-book-now">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        <span>Book Now</span>
+    </a>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282259369898" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.517 2.266 2.27 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436.002 9.858-4.417 9.86-9.858.002-2.637-1.01-5.11-2.85-6.953C16.643 1.95 14.168.93 11.53.93c-5.44 0-9.862 4.418-9.864 9.86-.001 1.702.461 3.366 1.34 4.811L1.93 21.57l6.236-1.636c1.1.6 2.2.9 3.3.9z"/>
+            <path d="M17.472 14.382c-.301-.15-1.781-.879-2.053-.978-.272-.098-.47-.147-.667.147-.197.296-.76.978-.932 1.176-.172.197-.344.223-.645.073-.3-.15-1.27-.468-2.42-1.493-.896-.798-1.502-1.784-1.678-2.083-.176-.3-.019-.461.13-.61l.441-.515c.15-.172.2-.296.3-.492.1-.197.05-.367-.025-.515-.075-.15-.667-1.607-.914-2.203-.242-.581-.487-.5-.667-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.781-.728 2.032-1.43.25-.702.25-1.303.175-1.43-.075-.127-.272-.198-.57-.347z"/>
+        </svg>
+    </a>
+
+    <!-- Header Navigation -->
+    <header class="navbar-wrapper" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo-area" aria-label="Apollo Autoworks Semarang Home">
+                <img src="logo.png" alt="Apollo Autoworks Logo" class="nav-logo">
+                <span class="logo-text">APOLLO <span class="logo-text-sub">AUTOWORKS</span></span>
+            </a>
+
+            <!-- Menu Button for Mobile -->
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+
+            <!-- Navigation Menu -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#why-choose" class="nav-link">Why Us</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#packages" class="nav-link">Packages</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#booking" class="nav-link mob-only">Booking</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#booking" class="nav-btn-book">Book Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-wrapper">
+                <img src="assets/images/hero_background.png" alt="Cinematic luxury car in detailing workshop" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <!-- Floating Particles Canvas -->
+            <canvas id="particles-canvas" class="particles-canvas"></canvas>
+
+            <div class="hero-content-container">
+                <div class="hero-text-side">
+                    <div class="hero-badge reveal-fade-up">EST. 2024 • SEMARANG</div>
+                    <h1 class="hero-title reveal-fade-up">Premium<br>Automotive Care<br>Starts Here</h1>
+                    <p class="hero-subtitle reveal-fade-up">
+                        Apollo Autoworks delivers premium automotive care through precision detailing, ceramic coating, paint protection film, oil service, and lighting upgrades to keep every vehicle performing and looking its best.
+                    </p>
+                    <div class="hero-actions reveal-fade-up">
+                        <a href="#booking" class="btn-primary">Book Appointment</a>
+                        <a href="#services" class="btn-secondary">Explore Services</a>
+                    </div>
+                </div>
+
+                <div class="hero-card-side reveal-fade-up">
+                    <div class="glass-card hero-glass-card">
+                        <div class="card-glow"></div>
+                        <div class="hero-card-header">
+                            <span class="est-tag">Est. 2024</span>
+                            <span class="location-tag">Semarang</span>
+                        </div>
+                        <h3 class="hero-card-title">OUR SPECIALTIES</h3>
+                        <ul class="hero-specialty-list">
+                            <li>
+                                <span class="bullet-orange"></span>
+                                <span class="list-text">Premium Car Wash</span>
+                            </li>
+                            <li>
+                                <span class="bullet-orange"></span>
+                                <span class="list-text">Detailing & Coating</span>
+                            </li>
+                            <li>
+                                <span class="bullet-orange"></span>
+                                <span class="list-text">Paint Protection Film</span>
+                            </li>
+                            <li>
+                                <span class="bullet-orange"></span>
+                                <span class="list-text">Oil Change</span>
+                            </li>
+                            <li>
+                                <span class="bullet-orange"></span>
+                                <span class="list-text">Autolighting</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-section">
+            <div class="section-container">
+                <div class="split-layout">
+                    <div class="about-image-side reveal-fade-up">
+                        <div class="image-border-glow">
+                            <img src="assets/images/about_technician.png" alt="Detailing technician polishing luxury car" class="about-img">
+                        </div>
+                    </div>
+                    <div class="about-content-side reveal-fade-up">
+                        <div class="section-subtitle">ABOUT APOLLO AUTOWORKS</div>
+                        <h2 class="section-title">Crafting Automotive Perfection</h2>
+                        <p class="about-text">
+                            Apollo Autoworks is a premium automotive workshop dedicated to restoring, protecting, and enhancing every vehicle with meticulous craftsmanship. Since 2024, we have provided comprehensive automotive care services using professional equipment, premium products, and experienced technicians to ensure every customer drives away with confidence.
+                        </p>
+                        
+                        <!-- Animated Statistics Grid -->
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="500">0</div>
+                                <div class="stat-label">Vehicles Serviced</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="98">0</div>
+                                <div class="stat-label">Satisfaction Rate</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="5">0</div>
+                                <div class="stat-label">Core Services</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="2024">2000</div>
+                                <div class="stat-label">Established</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Apollo Section -->
+        <section id="why-choose" class="why-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">THE APOLLO STANDARD</span>
+                    <h2 class="section-title text-center">Why Choose Apollo Autoworks?</h2>
+                    <p class="section-desc text-center">We treat every vehicle as our own, utilizing industry-leading methodologies and premium products to deliver unmatched results.</p>
+                </div>
+                
+                <div class="why-grid">
+                    <!-- Card 1 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><polyline points="17 11 19 13 23 9"></polyline></svg>
+                        </div>
+                        <h3>Professional Technicians</h3>
+                        <p>Our detailers and mechanics are certified, highly trained, and passionate about automotive perfection.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3>Premium Products</h3>
+                        <p>We source only high-tier products, from ceramic coatings to lubricants, from leading international brands.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                        </div>
+                        <h3>Modern Equipment</h3>
+                        <p>Our workshop is fully outfitted with advanced tools, high-end polishers, and modern diagnostic systems.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                        </div>
+                        <h3>Precision Detailing</h3>
+                        <p>We work pixel by pixel, addressing every crevice, scratch, and swirl to restore factory-level perfection.</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <h3>Trusted Quality</h3>
+                        <p>Apollo is recognized for reliability. Our reputation in Semarang is built on transparent and superior results.</p>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="why-card glass-card reveal-fade-up" data-tilt>
+                        <div class="why-card-glow"></div>
+                        <div class="why-icon-box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg>
+                        </div>
+                        <h3>Customer Satisfaction</h3>
+                        <p>Your satisfaction is our obsession. We provide detailed consultations and custom care advice for every car.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">OUR SPECIALTIES</span>
+                    <h2 class="section-title text-center">Elite Automotive Services</h2>
+                    <p class="section-desc text-center">From deep washing to full paint protection, discover our specialized treatments designed for luxury vehicles.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card reveal-fade-up">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M12 2v20M2 12h20M7 7l10 10M7 17l10-10"/></svg>
+                        </div>
+                        <h3>Premium Car Wash</h3>
+                        <p>Deep exterior and interior cleaning with safe washing techniques, foam cannon, snow shampoo, and micro-fiber drying to ensure zero swirl marks.</p>
+                        <ul class="service-features">
+                            <li>Two-bucket washing method</li>
+                            <li>Wheel & undercarriage cleaning</li>
+                            <li>Interior vacuuming & conditioning</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card reveal-fade-up">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M12 3v1M12 20v1M3 12h1M20 12h1M5.6 5.6l.7.7M17.7 17.7l.7.7M5.6 18.4l.7-.7M17.7 6.3l.7-.7"/><circle cx="12" cy="12" r="4"/></svg>
+                        </div>
+                        <h3>Detailing & Coating</h3>
+                        <p>Professional multi-stage paint correction, compounding, polishing, and application of premium long-lasting ceramic coating for incredible gloss and hydrophobic protection.</p>
+                        <ul class="service-features">
+                            <li>Multi-stage swirl removal</li>
+                            <li>9H hardness ceramic coating</li>
+                            <li>Glass & trim protection</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card reveal-fade-up">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Paint Protection Film (PPF)</h3>
+                        <p>Invisible high-grade thermoplastic polyurethane shield protecting your paint from scratches, rock chips, bird droppings, acid rain, and UV oxidation with self-healing technology.</p>
+                        <ul class="service-features">
+                            <li>Self-healing properties</li>
+                            <li>High gloss or stealth matte options</li>
+                            <li>10-year durability warranty</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card glass-card reveal-fade-up">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M6 18h12M12 6v12M8 10l4-4 4 4"/></svg>
+                        </div>
+                        <h3>Oil Change</h3>
+                        <p>Engine oil and filter replacement using premium certified synthetic lubricants customized for performance, luxury, and daily commuter vehicles.</p>
+                        <ul class="service-features">
+                            <li>High-grade synthetic oil selection</li>
+                            <li>New premium oil filter</li>
+                            <li>Multi-point engine check</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 5 -->
+                    <div class="service-card glass-card reveal-fade-up">
+                        <div class="service-card-glow"></div>
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="svg-icon"><path d="M15 12h7m-7 3h4m-4-6h5M3 12h6M4 9h4M4 15h4m4-9v12"/></svg>
+                        </div>
+                        <h3>Autolighting Upgrades</h3>
+                        <p>Headlight restoration, LED & HID conversions, custom projector installations, and custom lighting styling to maximize visibility and enhance look.</p>
+                        <ul class="service-features">
+                            <li>Bi-LED projector installations</li>
+                            <li>Yellowed lens restoration</li>
+                            <li>Custom styling (devil eyes/halo)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Process Section -->
+        <section id="process" class="process-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">WORKFLOW PIPELINE</span>
+                    <h2 class="section-title text-center">Our Detailing Workflow</h2>
+                    <p class="section-desc text-center">Every vehicle undergoes a meticulous five-stage workflow to guarantee the highest level of detail and finishing.</p>
+                </div>
+
+                <div class="timeline-wrapper reveal-fade-up">
+                    <div class="timeline-line">
+                        <div class="timeline-line-fill" id="timeline-line-fill"></div>
+                    </div>
+                    
+                    <div class="timeline-steps">
+                        <div class="timeline-step" data-step="1">
+                            <div class="step-num-box">
+                                <span class="step-num">01</span>
+                            </div>
+                            <h3 class="step-title">Consultation</h3>
+                            <p class="step-desc">We discuss your vehicle's condition, goals, and customize our service packages to fit your specific needs.</p>
+                        </div>
+
+                        <div class="timeline-step" data-step="2">
+                            <div class="step-num-box">
+                                <span class="step-num">02</span>
+                            </div>
+                            <h3 class="step-title">Inspection</h3>
+                            <p class="step-desc">Detailed multi-point check of paint thickness, scratch depth, and mechanical items using professional scanners and gauges.</p>
+                        </div>
+
+                        <div class="timeline-step" data-step="3">
+                            <div class="step-num-box">
+                                <span class="step-num">03</span>
+                            </div>
+                            <h3 class="step-title">Service Process</h3>
+                            <p class="step-desc">Meticulous cleaning, detailing, polishing, coating or mechanical service executed by our expert specialists.</p>
+                        </div>
+
+                        <div class="timeline-step" data-step="4">
+                            <div class="step-num-box">
+                                <span class="step-num">04</span>
+                            </div>
+                            <h3 class="step-title">Quality Control</h3>
+                            <p class="step-desc">Every vehicle is inspected under high-intensity LED panel lights to ensure no details were missed or left imperfect.</p>
+                        </div>
+
+                        <div class="timeline-step" data-step="5">
+                            <div class="step-num-box">
+                                <span class="step-num">05</span>
+                            </div>
+                            <h3 class="step-title">Delivery</h3>
+                            <p class="step-desc">The completed vehicle is unveiled to the client, along with detailed protection guides and care instructions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before & After Gallery Section -->
+        <section id="gallery" class="gallery-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">VISUAL EVIDENCE</span>
+                    <h2 class="section-title text-center">Before & After Showcase</h2>
+                    <p class="section-desc text-center">Slide the handle on the image comparison tool to witness the restorative power of our detailing processes.</p>
+                </div>
+
+                <div class="gallery-filters reveal-fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="carwash">Car Wash</button>
+                    <button class="filter-btn" data-filter="detailing">Detailing</button>
+                    <button class="filter-btn" data-filter="coating">Coating</button>
+                    <button class="filter-btn" data-filter="ppf">PPF</button>
+                    <button class="filter-btn" data-filter="lighting">Lighting</button>
+                </div>
+
+                <div class="gallery-masonry-wrapper reveal-fade-up">
+                    <div class="comparison-slider-container" id="comparison-slider">
+                        <div class="image-before">
+                            <img src="assets/images/detailing_before_after.png" alt="Before restoration surface" class="slider-img">
+                            <span class="label-state label-before">BEFORE</span>
+                        </div>
+                        
+                        <div class="image-after">
+                            <img src="assets/images/detailing_before_after.png" alt="After restoration glossy surface" class="slider-img">
+                            <span class="label-state label-after">AFTER</span>
+                        </div>
+
+                        <div class="slider-handle">
+                            <div class="handle-line"></div>
+                            <div class="handle-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+                            </div>
+                            <div class="handle-line"></div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-grid" id="gallery-grid">
+                        <div class="gallery-item" data-category="carwash">
+                            <div class="gallery-item-inner">
+                                <div class="item-overlay">
+                                    <span class="item-title">Premium Foam Wash</span>
+                                    <span class="item-category">Car Wash</span>
+                                </div>
+                                <img src="assets/images/hero_background.png" alt="Foam wash detail">
+                            </div>
+                        </div>
+                        <div class="gallery-item" data-category="coating">
+                            <div class="gallery-item-inner">
+                                <div class="item-overlay">
+                                    <span class="item-title">9H Nano Coating Reflection</span>
+                                    <span class="item-category">Coating</span>
+                                </div>
+                                <img src="assets/images/about_technician.png" alt="Ceramic coating detail">
+                            </div>
+                        </div>
+                        <div class="gallery-item" data-category="ppf">
+                            <div class="gallery-item-inner">
+                                <div class="item-overlay">
+                                    <span class="item-title">Self-Healing PPF Wrap</span>
+                                    <span class="item-category">PPF</span>
+                                </div>
+                                <img src="assets/images/detailing_before_after.png" alt="Paint protection film application">
+                            </div>
+                        </div>
+                        <div class="gallery-item" data-category="lighting">
+                            <div class="gallery-item-inner">
+                                <div class="item-overlay">
+                                    <span class="item-title">Bi-LED Projector Retrofit</span>
+                                    <span class="item-category">Lighting</span>
+                                </div>
+                                <img src="assets/images/hero_background.png" alt="Car Headlight upgrade">
+                            </div>
+                        </div>
+                        <div class="gallery-item" data-category="detailing">
+                            <div class="gallery-item-inner">
+                                <div class="item-overlay">
+                                    <span class="item-title">Multi-stage Polish finish</span>
+                                    <span class="item-category">Detailing</span>
+                                </div>
+                                <img src="assets/images/about_technician.png" alt="Multi-stage compounding">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fullscreen Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <span class="lightbox-close" id="lightbox-close">&times;</span>
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Enlarged view">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+
+        <!-- Premium Packages / Pricing Section -->
+        <section id="packages" class="packages-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">SELECT YOUR CARE LEVEL</span>
+                    <h2 class="section-title text-center">Premium Service Packages</h2>
+                    <p class="section-desc text-center">Tailored detailing packages designed to provide the perfect tier of care, protection, and enhancement.</p>
+                </div>
+
+                <div class="packages-grid">
+                    <!-- Package 1 -->
+                    <div class="package-card glass-card reveal-fade-up">
+                        <div class="pkg-badge">ESSENTIAL</div>
+                        <h3 class="pkg-title">Basic Care</h3>
+                        <p class="pkg-desc">Perfect option for regular maintenance to preserve clarity and cleanliness.</p>
+                        <div class="pkg-price">
+                            <span class="price-val">Start From IDR 500k</span>
+                        </div>
+                        <hr class="pkg-divider">
+                        <ul class="pkg-features">
+                            <li><span class="check-icon">✓</span> Premium Foam Wash</li>
+                            <li><span class="check-icon">✓</span> Interior Deep Vacuum</li>
+                            <li><span class="check-icon">✓</span> Windshield & Glass Wash</li>
+                            <li><span class="check-icon">✓</span> Engine Bay Dust Off</li>
+                            <li><span class="check-icon">✓</span> Spray Sealant Coating</li>
+                            <li class="disabled"><span class="cross-icon">✗</span> Multi-stage Compounding</li>
+                            <li class="disabled"><span class="cross-icon">✗</span> 9H Nano Ceramic Coating</li>
+                            <li class="disabled"><span class="cross-icon">✗</span> PPF Protection Wrap</li>
+                        </ul>
+                        <a href="#booking" class="btn-secondary pkg-btn">Select Plan</a>
+                    </div>
+
+                    <!-- Package 2 (Highlighted) -->
+                    <div class="package-card glass-card highlighted reveal-fade-up">
+                        <div class="pkg-glow"></div>
+                        <div class="pkg-badge highlighted-badge">MOST POPULAR</div>
+                        <h3 class="pkg-title">Premium Detail</h3>
+                        <p class="pkg-desc">Our flagship detailing service providing deep restoration and high gloss protection.</p>
+                        <div class="pkg-price">
+                            <span class="price-val">Start From IDR 2.5M</span>
+                        </div>
+                        <hr class="pkg-divider">
+                        <ul class="pkg-features">
+                            <li><span class="check-icon">✓</span> All Basic Care Features</li>
+                            <li><span class="check-icon">✓</span> Clay Bar Paint Decontamination</li>
+                            <li><span class="check-icon">✓</span> 3-Stage Paint Correction</li>
+                            <li><span class="check-icon">✓</span> Interior Leather Conditioning</li>
+                            <li><span class="check-icon">✓</span> 3-Year Nano Ceramic Coating (2 Layers)</li>
+                            <li><span class="check-icon">✓</span> Headlight Restoration</li>
+                            <li><span class="check-icon">✓</span> Engine Bay Detailed Dressing</li>
+                            <li class="disabled"><span class="cross-icon">✗</span> PPF Protection Wrap</li>
+                        </ul>
+                        <a href="#booking" class="btn-primary pkg-btn">Select Plan</a>
+                    </div>
+
+                    <!-- Package 3 -->
+                    <div class="package-card glass-card reveal-fade-up">
+                        <div class="pkg-badge">ULTIMATE</div>
+                        <h3 class="pkg-title">Ultimate Protection</h3>
+                        <p class="pkg-desc">The absolute peak of vehicle protection and preservation using self-healing PPF.</p>
+                        <div class="pkg-price">
+                            <span class="price-val">Call for Pricing</span>
+                        </div>
+                        <hr class="pkg-divider">
+                        <ul class="pkg-features">
+                            <li><span class="check-icon">✓</span> All Premium Detail Features</li>
+                            <li><span class="check-icon">✓</span> Paint Protection Film (PPF) on High Impact Zones</li>
+                            <li><span class="check-icon">✓</span> Self-Healing Film Technology</li>
+                            <li><span class="check-icon">✓</span> Ceramic Coating Over Film Wrapper</li>
+                            <li><span class="check-icon">✓</span> 10-Year Warranty against Yellowing</li>
+                            <li><span class="check-icon">✓</span> Wheel Hub Coating Protection</li>
+                            <li><span class="check-icon">✓</span> Glass Hydrophobic Coating Treatment</li>
+                            <li><span class="check-icon">✓</span> Priority Consultation & Support</li>
+                        </ul>
+                        <a href="#booking" class="btn-secondary pkg-btn">Select Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">TESTIMONIALS</span>
+                    <h2 class="section-title text-center">What Our Clients Say</h2>
+                    <p class="section-desc text-center">Hear from luxury car owners who trust Apollo Autoworks Semarang to protect and maintain their valuable assets.</p>
+                </div>
+
+                <div class="testimonials-slider-wrapper reveal-fade-up">
+                    <div class="watermark-bg">APOLLO</div>
+                    
+                    <div class="testimonials-container" id="testimonials-container">
+                        <div class="testimonial-card glass-card active">
+                            <div class="stars-rating">★★★★★</div>
+                            <p class="client-quote">"Saya membawa Porsche 911 saya ke Apollo untuk Coating dan PPF. Hasilnya sangat memuaskan, cat mobil berkilau sangat jernih dan terlindungi dari batu kerikil jalanan. Pelayanannya sangat profesional dan detail."</p>
+                            <div class="client-details">
+                                <div class="client-meta">
+                                    <h4 class="client-name">Budi Santoso</h4>
+                                    <span class="client-car">Porsche 911 Carrera</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card glass-card">
+                            <div class="stars-rating">★★★★★</div>
+                            <p class="client-quote">"Sangat merekomendasikan layanan Autolighting di Apollo. Lampu mobil lama saya yang buram dan kuning disulap jadi super terang dengan projector LED. Garapannya rapi tanpa merusak housing asli."</p>
+                            <div class="client-details">
+                                <div class="client-meta">
+                                    <h4 class="client-name">Andi Wijaya</h4>
+                                    <span class="client-car">Toyota Alphard</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card glass-card">
+                            <div class="stars-rating">★★★★★</div>
+                            <p class="client-quote">"Car Wash-nya sangat detail! Metode pembersihannya sangat aman sehingga tidak memicu swirl marks baru pada mobil hitam saya. Pelayanannya ramah dan ruang tunggunya sangat nyaman."</p>
+                            <div class="client-details">
+                                <div class="client-meta">
+                                    <h4 class="client-name">Rian Pratama</h4>
+                                    <span class="client-car">BMW M3 Competition</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slider-dots" id="slider-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">COMMON QUESTIONS</span>
+                    <h2 class="section-title text-center">Frequently Asked Questions</h2>
+                    <p class="section-desc text-center">Find answers to common questions about our car detailing, ceramic coating, and workshop procedures.</p>
+                </div>
+
+                <div class="faq-accordion-wrapper reveal-fade-up">
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>How long does detailing take?</span>
+                            <span class="faq-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Typically, a complete multi-stage detail and ceramic coating takes between 2 to 3 days depending on the vehicle size and the severity of paint defects. We ensure ample time for proper paint correction and curing of coating layers.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>What is Ceramic Coating?</span>
+                            <span class="faq-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Ceramic Coating is a liquid polymer chemical compound that bonds semi-permanently with a vehicle's factory paint. It creates a sacrificial, hydrophobic protective layer that shields the surface from ultraviolet rays, bird droppings, acid rain, and light chemical stains, while dramatically improving gloss and making wash maintenance much easier.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>How long does PPF last?</span>
+                            <span class="faq-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Our premium Paint Protection Film (PPF) is designed to last between 7 to 10 years depending on maintenance. It features built-in self-healing properties that allow light scratches and swirls to disappear when exposed to engine or sun heat, and comes with a solid warranty against bubbling, cracking, or yellowing.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Do I need an appointment?</span>
+                            <span class="faq-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-content">
+                            <p>Yes, we highly recommend booking an appointment in advance. This ensures we can dedicate our technicians and detailing bays specifically to your vehicle, guaranteeing the high-precision care we are known for without delays.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-trigger">
+                            <span>Which engine oil do you use?</span>
+                            <span class="faq-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                            </span>
+                        </button>
+                        <div class="faq-content">
+                            <p>We use high-grade, fully synthetic lubricants from leading brands (such as Motul, Liqui Moly, and Mobil 1) tailored specifically to your vehicle's engine specification, viscosity index, and manufacturer requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section id="booking" class="booking-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">SECURE YOUR SLOT</span>
+                    <h2 class="section-title text-center">Schedule an Appointment</h2>
+                    <p class="section-desc text-center">Fill out our booking form below. Our service advisor will contact you within 24 hours to confirm your reservation.</p>
+                </div>
+
+                <div class="split-layout">
+                    <div class="booking-form-wrapper reveal-fade-up">
+                        <div class="glass-card booking-glass-card">
+                            <div class="card-glow"></div>
+                            <form id="booking-form" class="booking-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="full-name">Full Name *</label>
+                                        <input type="text" id="full-name" required placeholder="E.g., Hizkia Ariel">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone-number">Phone Number (WhatsApp) *</label>
+                                        <input type="tel" id="phone-number" required placeholder="E.g., 082259369898">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="vehicle-brand">Vehicle Brand *</label>
+                                        <input type="text" id="vehicle-brand" required placeholder="E.g., BMW, Porsche">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="vehicle-model">Vehicle Model & Year *</label>
+                                        <input type="text" id="vehicle-model" required placeholder="E.g., 330i M Sport 2023">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="service-type">Select Service *</label>
+                                        <select id="service-type" required>
+                                            <option value="" disabled selected>Select service</option>
+                                            <option value="Premium Car Wash">Premium Car Wash</option>
+                                            <option value="Detailing & Coating">Detailing & Coating</option>
+                                            <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+                                            <option value="Oil Change">Oil Change</option>
+                                            <option value="Autolighting Upgrades">Autolighting Upgrades</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="preferred-date">Preferred Date *</label>
+                                        <input type="date" id="preferred-date" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message / Special Requests</label>
+                                    <textarea id="message" rows="4" placeholder="Any specific requirements or issues you want us to address..."></textarea>
+                                </div>
+                                <button type="submit" class="btn-primary form-submit-btn">
+                                    <span>Submit Request via WhatsApp</span>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                                </button>
+                                <div class="form-status" id="form-status"></div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="booking-info-wrapper reveal-fade-up">
+                        <div class="info-content">
+                            <div class="info-card glass-card">
+                                <div class="card-glow"></div>
+                                <h3>Workshop Information</h3>
+                                <ul class="info-list">
+                                    <li>
+                                        <div class="info-icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        </div>
+                                        <div>
+                                            <strong>Address</strong>
+                                            <p>Jl. Jenderal Sudirman No. 120, Semarang, Jawa Tengah, Indonesia</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="info-icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                        </div>
+                                        <div>
+                                            <strong>Phone / WhatsApp</strong>
+                                            <p><a href="tel:+6282259369898" class="text-link">0822-5936-9898</a> (Consultation)</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="info-icon">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                                        </div>
+                                        <div>
+                                            <strong>Business Hours</strong>
+                                            <p>Monday - Saturday: 08:00 AM - 06:00 PM<br>Sunday: By Appointment Only</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="map-container reveal-fade-up">
+                                <div class="map-placeholder">
+                                    <div class="map-glow"></div>
+                                    <iframe 
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.2260742188686!2d110.40922617475762!3d-6.982635993018241!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708b4ea1e3ef0b%3A0xd73df1ec21f66cb7!2sJl.%20Jenderal%20Sudirman%2C%20Semarang%20Barat%2C%20Kota%20Semarang%2C%20Jawa%20Tengah!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" 
+                                        width="100%" 
+                                        height="100%" 
+                                        style="border:0;" 
+                                        allowfullscreen="" 
+                                        loading="lazy" 
+                                        referrerpolicy="no-referrer-when-downgrade">
+                                    </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-section">
+            <div class="section-container">
+                <div class="section-header reveal-fade-up">
+                    <span class="section-subtitle">GET IN TOUCH</span>
+                    <h2 class="section-title text-center">Contact Apollo Autoworks</h2>
+                    <p class="section-desc text-center">Have queries or need quick information? Connect with our team directly via your preferred channel.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <a href="https://wa.me/6282259369898" target="_blank" rel="noopener noreferrer" class="contact-card glass-card reveal-fade-up">
+                        <div class="contact-card-glow"></div>
+                        <div class="contact-card-icon wa-icon-color">
+                            <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.517 2.266 2.27 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436.002 9.858-4.417 9.86-9.858.002-2.637-1.01-5.11-2.85-6.953C16.643 1.95 14.168.93c-11.53.93c-5.44 0-9.862 4.418-9.864 9.86-.001 1.702.461 3.366 1.34 4.811L1.93 21.57l6.236-1.636c1.1.6 2.2.9 3.3.9z"/></svg>
+                        </div>
+                        <h3>WhatsApp Chat</h3>
+                        <p class="contact-highlight">0822-5936-9898</p>
+                        <p class="contact-meta-desc">Immediate response during business hours.</p>
+                    </a>
+
+                    <a href="https://instagram.com/apollo.autoworks" target="_blank" rel="noopener noreferrer" class="contact-card glass-card reveal-fade-up">
+                        <div class="contact-card-glow"></div>
+                        <div class="contact-card-icon ig-icon-color">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p class="contact-highlight">@apollo.autoworks</p>
+                        <p class="contact-meta-desc">Follow us for detailing reels & updates.</p>
+                    </a>
+
+                    <div class="contact-card glass-card reveal-fade-up">
+                        <div class="contact-card-glow"></div>
+                        <div class="contact-card-icon map-icon-color">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <h3>Workshop Location</h3>
+                        <p class="contact-highlight">Semarang City</p>
+                        <p class="contact-meta-desc">Jl. Jenderal Sudirman No. 120, Semarang.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-glow"></div>
+        <div class="section-container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about-col">
+                    <a href="#" class="logo-area">
+                        <img src="logo.png" alt="Apollo Autoworks Logo" class="footer-logo">
+                        <span class="logo-text">APOLLO <span class="logo-text-sub">AUTOWORKS</span></span>
+                    </a>
+                    <p class="footer-bio">
+                        Established in 2024. Apollo Autoworks Semarang represents luxury automotive care, detailing, premium paint coatings, paint protection film, and lighting customizations. 
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#gallery">Before & After</a></li>
+                        <li><a href="#packages">Pricing Packages</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Premium Car Wash</a></li>
+                        <li><a href="#services">Detailing & Coating</a></li>
+                        <li><a href="#services">Paint Protection Film</a></li>
+                        <li><a href="#services">Oil Change Service</a></li>
+                        <li><a href="#services">Autolighting Upgrades</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Business Hours</h4>
+                    <ul class="footer-info-list">
+                        <li>
+                            <span class="day-span">Mon - Sat:</span>
+                            <span class="time-span">08:00 AM - 06:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day-span">Sunday:</span>
+                            <span class="time-span">By Appointment Only</span>
+                        </li>
+                        <li class="tel-li">
+                            <strong>WhatsApp Hotline:</strong><br>
+                            <a href="https://wa.me/6282259369898" class="footer-wa-link">0822-5936-9898</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Apollo Autoworks Semarang. All Rights Reserved. Crafted with Meticulous Precision.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/apollo.autoworks" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://wa.me/6282259369898" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.517 2.266 2.27 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436.002 9.858-4.417 9.86-9.858.002-2.637-1.01-5.11-2.85-6.953C16.643 1.95 14.168.93c-11.53.93c-5.44 0-9.862 4.418-9.864 9.86-.001 1.702.461 3.366 1.34 4.811L1.93 21.57l6.236-1.636c1.1.6 2.2.9 3.3.9z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-benchcode">
+                BenchCode™
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
